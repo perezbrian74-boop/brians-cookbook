@@ -3,6 +3,7 @@ import { Search, Clock, Users, Heart, X, Plus } from "lucide-react";
 import { cuisinesOf, totalMinutes, fmtMinutes, loadPref, savePref, isNew } from "../lib/recipes.js";
 import { Photo, FavButton } from "./shared.jsx";
 import RadioPills from "./RadioPills.jsx";
+import Landing, { scrollToRecipes } from "./Landing.jsx";
 
 /** Course filter: recipes tagged "appetizer". */
 const isAppetizer = (r) => (r.tags || []).includes("appetizer");
@@ -26,6 +27,12 @@ export default function Browse({ recipes: RECIPES, favs, onToggleFav, isOwner })
     return SORTS.some((o) => o.value === s) ? s : "recent";
   });
   React.useEffect(() => savePref("sort", sort), [sort]);
+  // Typing a search while the welcome screen fills the view: bring the results up.
+  const searching = query.trim() !== "";
+  React.useEffect(() => {
+    const list = document.getElementById("recipes");
+    if (searching && list && list.getBoundingClientRect().top > window.innerHeight * 0.5) scrollToRecipes();
+  }, [searching]);
 
   const q = query.toLowerCase().trim();
   const list = RECIPES.filter((r) => {
@@ -89,11 +96,13 @@ export default function Browse({ recipes: RECIPES, favs, onToggleFav, isOwner })
         </div>
       </header>
 
-      <main className="cb-wrap cb-main">
+      <Landing count={RECIPES.length} />
+
+      <main id="recipes" className="cb-wrap cb-main">
         <div className="cb-intro">
-          <h1 className="cb-display">What are we cooking?</h1>
+          <h2 className="cb-display">What are we cooking?</h2>
           <p className="cb-lead">
-            {RECIPES.length} recipes from weeknight braises to espresso martinis. Search by dish, ingredient or tag.
+            Search by dish, ingredient or tag, or filter by cuisine.
           </p>
         </div>
 
