@@ -1,5 +1,404 @@
 [
   {
+    "id": 62,
+    "slug": "skillet-chicken-potpie",
+    "title": "Skillet Chicken Potpie",
+    "cuisine": "American",
+    "tags": [
+      "chicken",
+      "puff pastry",
+      "comfort food",
+      "cast iron"
+    ],
+    "prepTime": "30 min",
+    "cookTime": "1 hr",
+    "servings": 4,
+    "photo": "photos/skillet-chicken-potpie.webp",
+    "photoCredit": "Craig Lee / The New York Times",
+    "ingredients": [
+      "2 lb bone-in, skin-on chicken breasts or thighs (smaller is better)",
+      "Kosher salt and freshly ground black pepper",
+      "2 tbsp olive oil",
+      "3 small carrots, thinly sliced (about 6 oz)",
+      "3 celery stalks, thinly sliced (about 6 oz)",
+      "2 garlic cloves, finely chopped",
+      "1 medium onion, finely chopped",
+      "1 tbsp thyme leaves, coarsely chopped",
+      "⅓ cup all-purpose flour",
+      "3 cups low-sodium chicken broth or stock",
+      "1 cup frozen peas, thawed",
+      "¼ cup finely chopped parsley",
+      "1 sheet (12 to 14 oz) frozen puff pastry, thawed and rolled to a 12-inch circle",
+      "1 large egg, beaten"
+    ],
+    "steps": [
+      "Heat the oven to 425°F and line a sheet pan with parchment.",
+      "Sear the chicken. Season the chicken with salt and pepper. Heat the oil in a 10-inch cast-iron skillet over medium. Sear skin-side down until deep golden and some fat has rendered, 5 to 8 minutes, then turn and brown all over until cooked through, 8 to 10 minutes more. Move to a plate and keep all the drippings in the pan.",
+      "Cook the vegetables. Add the carrots, celery, garlic, onion and thyme to the drippings, season, and cook until just tender, 5 to 8 minutes. Stir in the flour and cook, stirring constantly, until it turns light golden with no raw bits, about 3 minutes.",
+      "Make the gravy. Add the broth ½ cup at a time, scraping up the browned bits. Once it's all in, bring to a simmer and take the pan off the heat.",
+      "Add the chicken. Pull off the bones and skin and shred the meat into bite-size pieces (keep any tender skin, discard the rubbery bits). Underdone pieces will finish in the oven. Stir the chicken, peas and parsley into the skillet and season again.",
+      "Top with pastry. Lay the pastry over the skillet, letting it hang over the edges so it doesn't shrink. Whisk the egg with 1 tsp water and brush it over the top. Cut three 2½-inch slits about 1 inch apart and set the skillet on the lined sheet pan.",
+      "Bake. Bake until the pastry is golden and the filling bubbles, 20 to 25 minutes. Lower the oven to 375°F and bake until the pastry is cooked through and the filling has thickened, 15 to 20 minutes more. Let it cool slightly before serving."
+    ],
+    "notes": "Serves 4 to 6. Store-bought puff pastry gives a flakier top than pie crust. For a weeknight shortcut, use shredded rotisserie chicken and 1 to 2 tbsp butter in place of the chicken fat. Any pastry size works: trim it or roll it out to cover the skillet. Adapted from Alison Roman, NYT Cooking.",
+    "addedAt": "2026-11-28T02:53:47.000Z"
+  },
+  {
+    "id": 61,
+    "slug": "honey-roasted-sweet-potatoes-and-apples",
+    "title": "Honey-Roasted Sweet Potatoes and Apples",
+    "cuisine": "American",
+    "tags": [
+      "sweet potato",
+      "side",
+      "sheet pan",
+      "vegetarian"
+    ],
+    "prepTime": "10 min",
+    "cookTime": "30 min",
+    "servings": 4,
+    "photo": "photos/honey-roasted-sweet-potatoes-and-apples.webp",
+    "photoCredit": "Kate Sears / The New York Times",
+    "ingredients": [
+      "1½ lb sweet potatoes, carrots or parsnips (or a mix), peeled or not",
+      "2 firm apples or pears, such as Pink Lady or Bartlett",
+      "2 tbsp honey or maple syrup",
+      "2 tbsp extra-virgin olive oil",
+      "Salt",
+      "Generous pinch of red pepper flakes or black pepper"
+    ],
+    "steps": [
+      "Cut everything. Heat the oven to 425°F. Halve the vegetables lengthwise, then cut into ½-inch-thick wedges, cutting long pieces into roughly 4-inch lengths. Quarter the fruit through the stem and cut out the cores.",
+      "Roast. Toss everything on a sheet pan with the honey, oil and plenty of salt. Spread out in one layer and roast until tender and browned in spots, 25 to 30 minutes. Sprinkle with pepper flakes and serve warm or at room temperature."
+    ],
+    "notes": "Easy enough for a weeknight, nice enough for the holidays. Add 1 tsp cinnamon, cardamom or ginger before roasting, chopped nuts near the end, or citrus zest with the pepper flakes. Adapted from Ali Slagle, NYT Cooking.",
+    "addedAt": "2026-11-28T02:53:47.000Z"
+  },
+  {
+    "id": 60,
+    "slug": "porchetta-pork-roast",
+    "title": "Porchetta Pork Roast",
+    "cuisine": "Italian",
+    "tags": [
+      "pork",
+      "roast",
+      "crowd",
+      "make ahead"
+    ],
+    "prepTime": "30 min",
+    "cookTime": "3 hr 30 min",
+    "servings": 10,
+    "photo": "photos/porchetta-pork-roast.webp",
+    "photoCredit": "Andrew Scrivani / The New York Times",
+    "ingredients": [
+      "1 bone-in, skin-on pork shoulder roast (7 to 8 lb), or a 6- to 7-lb boneless roast, fat trimmed to ¼ inch",
+      "¼ cup chopped fennel fronds",
+      "¼ cup chopped fresh rosemary",
+      "2 tsp chopped fresh sage leaves",
+      "5 garlic cloves, grated or mashed to a paste",
+      "Finely grated zest of 1 lemon",
+      "1½ tbsp kosher salt",
+      "1 tsp fennel seed",
+      "¾ tsp red pepper flakes",
+      "½ tsp black pepper",
+      "¼ cup extra-virgin olive oil"
+    ],
+    "steps": [
+      "Score the skin. Cut through the skin and fat all over the roast in a crosshatch, without cutting into the meat. A butcher can do this for you, or use your sharpest knife.",
+      "Season and marinate. In a food processor or mortar and pestle, combine the fennel fronds, rosemary, sage, garlic, lemon zest, salt, fennel seed, pepper flakes and black pepper. Add the oil and pulse or mash into a paste. Rub it all over the pork. Tie a boneless roast with string every 2 inches. Cover and refrigerate at least 6 hours, ideally overnight.",
+      "Roast. Take the pork out of the fridge 1 to 2 hours before cooking. Heat the oven to 450°F. Roast on a rimmed baking sheet for 35 minutes, then lower the oven to 325°F and roast 2 hours 45 minutes to 4 hours more, until the thickest part reads 180°F. Bone-in roasts take longer.",
+      "Rest and serve. Rest the pork on a board 15 to 30 minutes before slicing. Make sure everyone gets some crackling."
+    ],
+    "notes": "Serves 8 to 12. Plan on at least 6 hours (ideally overnight) for the herb rub to marinate. All the garlic, lemon and herb flavor of classic porchetta without boning a whole pig, and leftovers make great sandwiches. Adapted from Melissa Clark, NYT Cooking.",
+    "addedAt": "2026-11-28T02:53:47.000Z"
+  },
+  {
+    "id": 59,
+    "slug": "pork-chops-in-lemon-caper-sauce",
+    "title": "Pork Chops in Lemon-Caper Sauce",
+    "cuisine": "American",
+    "tags": [
+      "pork",
+      "weeknight",
+      "skillet",
+      "southern"
+    ],
+    "prepTime": "10 min",
+    "cookTime": "25 min",
+    "servings": 4,
+    "photo": "photos/pork-chops-in-lemon-caper-sauce.webp",
+    "photoCredit": "Rachel Vanni / The New York Times",
+    "ingredients": [
+      "4 bone-in pork chops (about 8 oz each)",
+      "Kosher salt and freshly cracked black pepper",
+      "½ tsp dried thyme leaves",
+      "2 tbsp olive oil",
+      "4 tbsp unsalted butter",
+      "1 very small shallot, minced (about 1 tbsp)",
+      "2 garlic cloves, minced (about 1 tsp)",
+      "2 tsp all-purpose flour",
+      "1 cup dry white wine",
+      "1½ cups chicken stock, homemade or low-sodium",
+      "2 tbsp drained capers",
+      "2 tbsp minced fresh parsley, plus more to garnish",
+      "1 tsp freshly grated lemon zest, plus 2 tbsp juice",
+      "Hot sauce (optional)"
+    ],
+    "steps": [
+      "Sear the chops. Pat the chops dry and season them boldly with salt, pepper and the thyme. Heat the oil in a large skillet over medium until it shimmers. Cook the chops until well browned and cooked through, about 5 minutes per side, then move them to a plate and cover to keep warm.",
+      "Make the sauce base. Pour off the fat, then melt 2 tbsp butter in the skillet over medium until it sizzles. Cook the shallot and garlic until soft, about 1 minute. Stir in the flour for 2 minutes. Whisk in the wine and stock, turn the heat to high and bring to a boil, scraping up the browned bits. Drop to medium-high and cook until reduced by half, 7 to 10 minutes.",
+      "Finish and serve. Stir in the capers, parsley, lemon zest and juice, and hot sauce if you like, and simmer 1 to 2 minutes. Swirl in the remaining 2 tbsp butter until the sauce is smooth. Nestle the chops in to warm through for a couple of minutes, then serve with sauce spooned over and more parsley."
+    ],
+    "notes": "Smothered pork chops dressed up with lemon, capers and butter. From Toni Tipton-Martin's \"Jubilee,\" adapted by Sam Sifton for NYT Cooking.",
+    "addedAt": "2026-11-28T02:53:47.000Z"
+  },
+  {
+    "id": 58,
+    "slug": "coq-au-vin",
+    "title": "Coq au Vin",
+    "cuisine": "French",
+    "tags": [
+      "chicken",
+      "braise",
+      "red wine",
+      "make ahead"
+    ],
+    "prepTime": "30 min",
+    "cookTime": "2 hr",
+    "servings": 4,
+    "photo": "photos/coq-au-vin.webp",
+    "photoCredit": "Christopher Testani / The New York Times",
+    "ingredients": [
+      "3 lb chicken legs and thighs",
+      "2½ tsp kosher salt, plus more as needed",
+      "½ tsp freshly ground black pepper, plus more to taste",
+      "3 cups hearty red wine, preferably Burgundy",
+      "1 bay leaf",
+      "1 tsp chopped fresh thyme leaves",
+      "4 oz lardons, pancetta or bacon, cut into ¼-inch dice (about 1 cup)",
+      "3 tbsp extra-virgin olive oil, plus more as needed",
+      "1 large onion, diced",
+      "1 large carrot, peeled and diced",
+      "8 oz white or brown mushrooms, halved if large and sliced (about 4 cups)",
+      "2 garlic cloves, minced",
+      "1 tsp tomato paste",
+      "1 tbsp all-purpose flour",
+      "2 tbsp brandy",
+      "3 tbsp unsalted butter",
+      "8 oz peeled pearl onions (12 to 15)",
+      "Pinch of sugar",
+      "2 slices white bread, crusts off, cut into triangles",
+      "¼ cup chopped parsley, plus more for serving"
+    ],
+    "steps": [
+      "Marinate. Season the chicken with 2¼ tsp salt and ½ tsp pepper. Combine with the wine, bay leaf and thyme in a large bowl, cover, and refrigerate at least 2 hours, ideally overnight.",
+      "Crisp the lardons. In a large Dutch oven, cook the lardons over medium-low until the fat renders and they're golden and crisp, 10 to 15 minutes. Lift them onto paper towels with a slotted spoon and keep the fat in the pot.",
+      "Brown the chicken. Take the chicken out of the wine (save the marinade) and pat it very dry. Heat the fat over medium until nearly smoking, then brown the chicken in a single layer, in batches if needed, 3 to 5 minutes per side, adding a little oil if the pot looks dry. Set the pieces aside.",
+      "Cook the vegetables. Add the onion, carrot, half the mushrooms and the remaining ¼ tsp salt. Cook until lightly browned, about 8 minutes, scraping up the browned bits and lowering the heat if anything starts to burn.",
+      "Build the sauce. Stir in the garlic and tomato paste for 1 minute, then the flour for 1 minute more. Off the heat, push the vegetables to one side, pour the brandy into the empty side and light it with a match (or just let it bubble for 1 minute). When the flames die, add the saved marinade, bring to a boil and reduce by half, to about 1½ cups, around 12 minutes, skimming off any big patches of foam.",
+      "Braise. Return the chicken and its juices to the pot with half the lardons. Cover and simmer on low for 1 hour, turning the pieces halfway. Uncover and simmer 15 minutes more to thicken. Season to taste.",
+      "Cook the onions and mushrooms. Meanwhile, melt 1 tbsp butter with 2 tbsp oil in a large skillet over medium-high. Add the pearl onions, the sugar and a little salt, cover, turn the heat to low and cook 15 minutes, shaking the pan often. Uncover, push the onions aside, add the rest of the mushrooms, raise the heat to medium-high and cook until browned, 5 to 8 minutes. Remove them and wipe out the skillet.",
+      "Make the croutons. Melt 2 tbsp butter with 1 tbsp oil in the same skillet over medium until bubbling. Toast the bread until golden, about 2 minutes per side, then sprinkle with salt.",
+      "Serve. Dip the croutons in the sauce, then in parsley. Add the onions, mushrooms and remaining lardons to the pot, spoon sauce over everything, sprinkle with parsley, and serve topped with the croutons."
+    ],
+    "notes": "Marinate the chicken at least 2 hours, ideally overnight. All dark meat stays juicy through the long braise; if you use a whole cut-up chicken, add the breasts for the last 30 minutes. Adapted from Melissa Clark, NYT Cooking.",
+    "addedAt": "2026-11-28T02:53:47.000Z"
+  },
+  {
+    "id": 57,
+    "slug": "roast-chicken",
+    "title": "Roast Chicken",
+    "cuisine": "American",
+    "tags": [
+      "chicken",
+      "cast iron",
+      "weeknight",
+      "easy"
+    ],
+    "prepTime": "5 min",
+    "cookTime": "50 min",
+    "servings": 4,
+    "photo": "photos/roast-chicken.webp",
+    "photoCredit": "Ryan Liebe / The New York Times",
+    "ingredients": [
+      "1 whole chicken (3 to 4 lb), trimmed of excess fat",
+      "3 tbsp extra-virgin olive oil",
+      "Salt and freshly ground black pepper"
+    ],
+    "steps": [
+      "Heat the skillet with the oven. Set a cast-iron skillet on a low rack and heat the oven to 500°F. Rub the chicken all over with the oil and season it generously with salt and pepper.",
+      "Roast. Once the oven and pan are fully hot, carefully set the chicken in the skillet breast side up. Roast 15 minutes, then turn the oven down to 350°F and keep roasting until the skin is golden and the thickest part of the thigh reads 155 to 165°F.",
+      "Rest and carve. Tip the pan so the juices run out of the cavity into the skillet. Move the chicken to a platter, rest at least 5 minutes, then carve and serve with the pan juices."
+    ],
+    "notes": "Four ingredients and a screaming-hot cast-iron pan: crisp skin, juicy dark meat and white meat that stays moist. Adapted from Mark Bittman, NYT Cooking.",
+    "addedAt": "2026-11-28T02:53:47.000Z"
+  },
+  {
+    "id": 56,
+    "slug": "brown-butter-skillet-cornbread",
+    "title": "Brown Butter Skillet Cornbread",
+    "cuisine": "American",
+    "tags": [
+      "cornbread",
+      "cast iron",
+      "baking",
+      "side"
+    ],
+    "prepTime": "15 min",
+    "cookTime": "45 min",
+    "servings": 12,
+    "photo": "photos/brown-butter-skillet-cornbread.webp",
+    "photoCredit": "Andrew Scrivani / The New York Times",
+    "ingredients": [
+      "12 tbsp (1½ sticks) unsalted butter",
+      "½ cup maple syrup",
+      "2¼ cups buttermilk",
+      "3 large eggs",
+      "1½ cups yellow cornmeal, fine or medium grind",
+      "½ cup whole wheat flour",
+      "½ cup all-purpose flour",
+      "1½ tbsp baking powder",
+      "1½ tsp kosher salt",
+      "½ tsp baking soda"
+    ],
+    "steps": [
+      "Brown the butter. Heat the oven to 375°F. Melt the butter in an 11- or 12-inch ovenproof skillet (cast iron is best) over medium heat, swirling so it coats the sides, until the foam settles and it turns deep nut brown. Watch closely so it doesn't burn.",
+      "Make the batter. Pour the brown butter into a large bowl, leaving the pan unwiped. Whisk in the maple syrup, then the buttermilk. Once it's cool to the touch, whisk in the eggs, then the cornmeal, both flours, baking powder, salt and baking soda.",
+      "Bake. If the skillet has cooled, warm it on the stove for a few minutes, then scrape the batter back in. Bake until golden and a toothpick comes out clean, 30 to 40 minutes. Let it cool in the pan 10 minutes before slicing."
+    ],
+    "notes": "The hot buttered skillet gives this a dark, crunchy crust. No big skillet? Halve the recipe, or brown the butter in a saucepan and bake in a 9-by-13-inch pan. Adapted from Melissa Clark, NYT Cooking.",
+    "addedAt": "2026-11-28T02:53:47.000Z"
+  },
+  {
+    "id": 55,
+    "slug": "pumpkin-maple-cornbread",
+    "title": "Pumpkin Maple Cornbread",
+    "cuisine": "American",
+    "tags": [
+      "cornbread",
+      "pumpkin",
+      "baking",
+      "thanksgiving"
+    ],
+    "prepTime": "10 min",
+    "cookTime": "30 min",
+    "servings": 9,
+    "photo": "photos/pumpkin-maple-cornbread.webp",
+    "photoCredit": "Linda Xiao / The New York Times",
+    "ingredients": [
+      "½ cup plus 2 tbsp unsalted butter, melted and cooled slightly, plus more for the pan",
+      "1 cup finely ground yellow cornmeal",
+      "1 cup all-purpose flour",
+      "1 tsp baking powder",
+      "¾ tsp kosher salt",
+      "½ tsp baking soda",
+      "1 large egg",
+      "¾ cup packed light or dark brown sugar",
+      "1 cup canned pumpkin purée",
+      "½ cup buttermilk",
+      "½ cup plus 2 tbsp maple syrup",
+      "¼ cup pumpkin seeds (pepitas)"
+    ],
+    "steps": [
+      "Prep the pan. Heat the oven to 375°F. Butter an 8-inch square pan, line it with parchment that hangs over two sides by about 2 inches, and butter the parchment.",
+      "Mix the dry ingredients. Whisk the cornmeal, flour, baking powder, salt and baking soda in a medium bowl.",
+      "Mix the batter. In a large bowl, whisk ½ cup of the melted butter with the egg, brown sugar, pumpkin, buttermilk and ½ cup maple syrup. Fold in the dry ingredients, spread the batter in the pan, and smooth the top.",
+      "Bake. Scatter the pumpkin seeds over the top and bake until a toothpick in the center comes out with moist crumbs, 25 to 30 minutes. Meanwhile, stir the remaining 2 tbsp butter with the remaining 2 tbsp maple syrup.",
+      "Glaze and serve. Set the pan on a rack and brush the warm cornbread all over with the butter-maple mixture. Lift it out by the parchment, cut into squares, and serve warm or at room temperature."
+    ],
+    "notes": "Makes 9 to 12 pieces. Sweet enough for breakfast or dessert as well as the Thanksgiving table. Use finely ground cornmeal for the softest crumb, and toast any leftover cubes to serve with fruit and yogurt. Adapted from Samantha Seneviratne, NYT Cooking.",
+    "addedAt": "2026-11-28T02:53:47.000Z"
+  },
+  {
+    "id": 54,
+    "slug": "chipotle-orange-sweet-potatoes-with-pecan-crunch",
+    "title": "Chipotle-Orange Sweet Potatoes with Pecan Crunch",
+    "cuisine": "American",
+    "tags": [
+      "sweet potato",
+      "side",
+      "thanksgiving",
+      "vegetarian"
+    ],
+    "prepTime": "15 min",
+    "cookTime": "40 min",
+    "servings": 6,
+    "photo": "photos/chipotle-orange-sweet-potatoes-with-pecan-crunch.webp",
+    "photoCredit": "Christopher Testani / The New York Times",
+    "ingredients": [
+      "Sweet potatoes: 4 to 5 sweet potatoes (about 2¼ lb), skin on, cut into 2-inch-wide wedges",
+      "Sweet potatoes: 3 tbsp canola oil",
+      "Sweet potatoes: fine sea salt and black pepper",
+      "Pecan crunch: 2 tbsp unsalted butter",
+      "Pecan crunch: ½ cup panko bread crumbs",
+      "Pecan crunch: ½ cup pecans, roughly chopped",
+      "Pecan crunch: 1 tbsp raw sesame seeds",
+      "Pecan crunch: 2 tsp light brown sugar",
+      "Pecan crunch: 1 tbsp finely chopped fresh rosemary, plus a pinch to finish",
+      "Garlic sour cream: ¾ cup sour cream",
+      "Garlic sour cream: 1 garlic clove, crushed",
+      "Garlic sour cream: 1 tbsp water",
+      "Chipotle orange oil: 2 canned chipotles in adobo, finely minced",
+      "Chipotle orange oil: 3 tbsp canola oil",
+      "Chipotle orange oil: 1 orange (for ½ tsp finely grated zest and 2 tbsp juice)"
+    ],
+    "steps": [
+      "Heat the oven to 450°F.",
+      "Roast the sweet potatoes. Toss the wedges on a large sheet pan with the oil, ½ tsp salt and lots of pepper. Roast 30 to 35 minutes, flipping halfway, until tender and caramelized at the edges.",
+      "Make the pecan crunch while they roast. Melt the butter in a medium pan over medium heat. Add the panko, pecans, sesame seeds, brown sugar and ¼ tsp salt and cook, stirring often, until golden and crisp, about 5 minutes. Stir in the rosemary and set aside. It keeps at room temperature, loosely covered, for up to 8 hours.",
+      "Make the garlic sour cream. Stir the sour cream, garlic, water and ¼ tsp salt together.",
+      "Make the chipotle orange oil. Whisk the chipotles, oil, orange zest, orange juice and ¼ tsp salt. When the potatoes come out of the oven, drizzle 3 tbsp of the oil over them and toss gently on the pan.",
+      "Serve. Pile the sweet potatoes on a platter, spoon over the sour cream, drizzle with the rest of the chipotle oil, and finish with a couple of handfuls of pecan crunch and a pinch of rosemary."
+    ],
+    "notes": "Serves 6 as a side or 4 as a main. Smoky, spicy and crunchy instead of marshmallow-sweet, and the toppings come together while the oven does the work. Pumpkin or butternut squash work too. Adapted from Yotam Ottolenghi, NYT Cooking.",
+    "addedAt": "2026-11-28T02:53:47.000Z"
+  },
+  {
+    "id": 53,
+    "slug": "pot-roast",
+    "title": "Pot Roast",
+    "cuisine": "American",
+    "tags": [
+      "beef",
+      "braise",
+      "sunday dinner",
+      "comfort food"
+    ],
+    "prepTime": "30 min",
+    "cookTime": "2 hr 30 min",
+    "servings": 6,
+    "photo": "photos/pot-roast.webp",
+    "photoCredit": "Christopher Testani / The New York Times",
+    "ingredients": [
+      "3 lb boneless beef chuck roast",
+      "Kosher salt and black pepper",
+      "3 tbsp canola oil",
+      "4 tbsp unsalted butter",
+      "2 medium red onions, quartered",
+      "4 carrots, peeled and cut into 2-inch pieces",
+      "3 stalks celery, cut into 2-inch pieces",
+      "1 rutabaga (about 1 lb), peeled and cut into 12 to 16 pieces",
+      "8 cremini mushrooms, halved",
+      "2 parsnips, peeled and cut into 2-inch pieces",
+      "1 head garlic, top cut off to expose the cloves",
+      "¾ cup tomato paste",
+      "2 bay leaves",
+      "3 sprigs rosemary",
+      "1½ cups red wine, preferably cabernet",
+      "4 cups beef broth"
+    ],
+    "steps": [
+      "Sear the beef. Heat the oven to 350°F. Season the roast well with salt and pepper. Heat the oil in a large Dutch oven over medium-high and brown the meat until a dark crust forms, 3 to 4 minutes per side. Set it aside on a plate.",
+      "Brown the vegetables. Lower the heat to medium and melt the butter in the pot. Add the whole garlic head and all the vegetables and cook, stirring and scraping the bottom often, until they start to color, 8 to 10 minutes.",
+      "Toast the tomato paste. Stir in the tomato paste and cook, stirring often, until it darkens a little, about 5 minutes.",
+      "Reduce the wine. Add the bay leaves, rosemary and wine. Simmer, stirring now and then, until it cooks down to a thick, gravy-like consistency, 5 to 7 minutes.",
+      "Braise. Put the beef back in the pot, pour in the broth, cover, and move it to the oven for 2 hours 20 minutes.",
+      "Rest and serve. Let it sit at least 10 minutes, then slice the meat on a board. Pull out the bay leaves and rosemary stems, squeeze any garlic left in its skins into the pot, and serve the meat in shallow bowls with the vegetables and plenty of the cooking liquid."
+    ],
+    "notes": "Makes 6 to 8 servings. A chuck roast braised with root vegetables, tomato paste and red wine until spoon-tender. Adapted from Gavin Kaysen's recipe, as adapted by Brett Anderson for NYT Cooking.",
+    "addedAt": "2026-11-28T02:53:47.000Z"
+  },
+  {
     "id": 52,
     "slug": "classic-mulled-wine",
     "title": "Classic Mulled Wine",
