@@ -1,5 +1,41 @@
 [
   {
+    "id": 52,
+    "slug": "classic-mulled-wine",
+    "title": "Classic Mulled Wine",
+    "cuisine": "Drinks",
+    "tags": [
+      "wine",
+      "warm",
+      "holiday",
+      "winter",
+      "batch"
+    ],
+    "prepTime": "10 min",
+    "cookTime": "35 min",
+    "servings": 4,
+    "ingredients": [
+      "1 bottle (about 3 cups) dry red wine (Garnacha, Merlot, or Zinfandel)",
+      "¼ cup brandy or dark rum",
+      "1 orange, sliced into rounds",
+      "3 tbsp honey or maple syrup",
+      "3 cinnamon sticks, plus more to garnish",
+      "8 whole cloves",
+      "2 star anise pods",
+      "4 cardamom pods, lightly crushed",
+      "1 tbsp fresh ginger, sliced",
+      "½ cup apple cider or water"
+    ],
+    "steps": [
+      "Build the spice base. In a pot, add ½ cup apple cider or water, 3 tbsp honey or maple syrup, half the orange slices, the cinnamon sticks, cloves, star anise, cardamom, and ginger. Simmer gently for 5 minutes to bloom the spices and make a syrup.",
+      "Add the wine. Pour in the red wine and heat on low until steaming but never boiling, about 15 minutes. Boiling burns off the alcohol and turns the spices bitter.",
+      "Steep. Keep it on the lowest heat with the lid on for 15 minutes to let the flavors meld. Taste and add more honey if needed.",
+      "Finish and serve. Stir in ¼ cup brandy or dark rum right before serving. Strain into mugs and garnish with the remaining orange slices and a cinnamon stick."
+    ],
+    "notes": "Warm, spiced, and not too sweet. Pick a cheap, fruity, low-tannin red and save the good bottle. Swap the brandy for bourbon if you want more caramel-vanilla depth. For a party, double it and hold it in a slow cooker on \"warm.\"",
+    "addedAt": "2026-11-28T02:33:48.000Z"
+  },
+  {
     "id": 51,
     "slug": "baked-brie-with-fig-in-puff-pastry",
     "title": "Baked Brie with Fig in Puff Pastry",
