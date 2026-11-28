@@ -1,6 +1,5 @@
 import React from "react";
 import { ChevronDown } from "lucide-react";
-import wave from "../assets/brian-wave.svg?raw";
 import paella from "../assets/brian-paella.svg?raw";
 
 /** Scroll to the recipe list, smoothly unless the viewer prefers less motion. */
@@ -31,8 +30,7 @@ export default function Landing({ count }) {
         </div>
         <div className="cb-landing__art">
           <span className="cb-landing__disc" />
-          <span className="cb-landing__fig cb-landing__fig--paella" dangerouslySetInnerHTML={{ __html: paella }} />
-          <span className="cb-landing__fig cb-landing__fig--wave" dangerouslySetInnerHTML={{ __html: wave }} />
+          <span className="cb-landing__fig" dangerouslySetInnerHTML={{ __html: paella }} />
         </div>
       </div>
       <p className="cb-landing__cue" aria-hidden="true">
