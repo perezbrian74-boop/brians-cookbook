@@ -4,6 +4,7 @@ import { cuisinesOf, totalMinutes, fmtMinutes, loadPref, savePref, isNew } from 
 import { Photo, FavButton } from "./shared.jsx";
 import RadioPills from "./RadioPills.jsx";
 import Landing, { scrollToRecipes } from "./Landing.jsx";
+import SignOff from "./SignOff.jsx";
 
 /** Course filter: recipes tagged "appetizer". */
 const isAppetizer = (r) => (r.tags || []).includes("appetizer");
@@ -189,6 +190,7 @@ export default function Browse({ recipes: RECIPES, favs, onToggleFav, isOwner })
           </ul>
         )}
       </main>
+      <SignOff />
     </div>
   );
 }

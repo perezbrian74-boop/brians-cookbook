@@ -849,6 +849,58 @@ a { color: inherit; }
   .cb-landing__cue { display: none; }
 }
 
+/* ── Sign-off footer: Brian raises a glass ───────────────────── */
+.cb-signoff { background: var(--dl-surface); box-shadow: inset 0 1px 0 var(--dl-line); margin-top: var(--dl-s-12); }
+.cb-signoff__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: var(--dl-s-11);
+  padding-block: var(--dl-s-12) 0;
+}
+.cb-signoff__copy { display: flex; flex-direction: column; gap: var(--dl-s-4); min-width: 0; padding-bottom: var(--dl-s-12); }
+.cb-signoff__title {
+  font-family: var(--dl-font-serif);
+  font-weight: 600;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.05;
+  color: var(--dl-ink);
+}
+.cb-signoff__lead { font-size: 17px; line-height: 1.55; color: var(--dl-text-2); max-width: 40ch; }
+.cb-signoff__art { position: relative; height: min(46svh, 400px); min-width: 0; color: var(--dl-ink); }
+.cb-signoff__disc {
+  position: absolute; left: 50%; bottom: 0; width: 86%; aspect-ratio: 1; max-height: 92%;
+  transform: translateX(-50%); border-radius: var(--dl-r-pill) var(--dl-r-pill) 0 0; background: var(--dl-fill);
+}
+.cb-signoff__fig { position: absolute; bottom: 0; left: 50%; height: 100%; transform: translateX(-50%); }
+.cb-signoff__fig svg { display: block; height: 100%; width: auto; overflow: visible; }
+
+/* Sketch in from the top, then swirl the glass, slosh the whisky, pop a "cheers". */
+.cb-signoff__svg { clip-path: inset(0 0 100% 0); }
+.is-on .cb-signoff__svg { animation: cb-draw 1.4s cubic-bezier(.6, .05, .3, 1) forwards; }
+@keyframes cb-draw { to { clip-path: inset(0 0 0 0); } }
+.cb-glass, .cb-liquid, .cb-clink { transform-box: view-box; }
+.cb-glass { transform-origin: 152px 515px; }
+.cb-liquid { transform-origin: 155px 466px; }
+.cb-clink { transform-origin: 225px 390px; opacity: 0; }
+.is-on .cb-glass { animation: cb-swirl 5s ease-in-out 1.6s infinite; }
+.is-on .cb-liquid { animation: cb-slosh 5s ease-in-out 1.6s infinite; }
+.is-on .cb-clink { animation: cb-clink 5s ease-out 1.6s infinite; }
+@keyframes cb-swirl { 0% { transform: rotate(0); } 8% { transform: rotate(-8deg); } 16% { transform: rotate(7deg); } 24% { transform: rotate(-6deg); } 32% { transform: rotate(4deg); } 40%, 100% { transform: rotate(0); } }
+@keyframes cb-slosh { 0% { transform: rotate(0); } 10% { transform: rotate(9deg); } 18% { transform: rotate(-8deg); } 26% { transform: rotate(7deg); } 34% { transform: rotate(-4deg); } 44%, 100% { transform: rotate(0); } }
+@keyframes cb-clink { 0%, 44% { opacity: 0; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } 62% { opacity: 1; transform: scale(1); } 72%, 100% { opacity: 0; transform: scale(1); } }
+
+@media (max-width: 768px) {
+  .cb-signoff__inner { grid-template-columns: minmax(0, 1fr); gap: var(--dl-s-8); padding-block: var(--dl-s-11) 0; }
+  .cb-signoff__copy { order: -1; padding-bottom: 0; }
+  .cb-signoff__art { height: min(40svh, 320px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cb-signoff__svg { clip-path: none; }
+  .is-on .cb-signoff__svg, .is-on .cb-glass, .is-on .cb-liquid, .is-on .cb-clink { animation: none !important; }
+  .cb-clink { opacity: 1; }
+}
+
 /* ── Responsive (NYLA §9.2) ─────────────────────────────────── */
 @media (max-width: 1024px) {
   .cb-hero { gap: var(--dl-s-10); }
