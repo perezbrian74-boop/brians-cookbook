@@ -56,12 +56,15 @@ Read the recipe ${source}. Return ONLY a JSON object with these keys:
   "prepTime": string,         // like "15 min" or "1 hr 10 min". "" if not stated
   "cookTime": string,         // same format. "" if not stated
   "servings": number | null,  // how many it serves or makes; null if not stated
-  "ingredients": string[],    // one per item, amount first ("2 cups flour", "1/2 tsp salt"), units as written
+  "ingredients": string[],    // one per item, amount first ("2 cups flour", "1/2 tsp salt"), in US units
   "steps": string[],          // one per step, plain sentences, no numbering
   "notes": string             // tips, swaps or make-ahead notes from the recipe; "" if none
 }
 
-Rules: copy amounts, times and temperatures exactly; never invent an ingredient, amount or step.
+Units: this cookbook uses US units only. Convert any metric amount to US kitchen units, rounded
+to sensible amounts (g → oz or lb, kg → lb, ml/l → tsp, tbsp or cups, °C → °F rounded to 5, cm → inches),
+in both ingredients and steps, and drop the metric original. Leave US amounts as they are.
+Rules: otherwise copy amounts, times and temperatures exactly; never invent an ingredient, amount or step.
 Leave a field empty rather than guess. Skip ads, life stories, comments, nutrition and ratings.
 If there is no recipe at all, return {"error": "no recipe found"}.`;
 }

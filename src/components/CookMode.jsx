@@ -1,16 +1,17 @@
 import React from "react";
 import { ChevronLeft, ListChecks, X } from "lucide-react";
-import { scaleIngredient } from "../lib/recipes.js";
+import { scaleIngredient, scaleText } from "../lib/recipes.js";
 import { Checklist } from "./RecipePage.jsx";
 
 export default function CookMode({ recipe: r, servings, checked, onToggleCheck }) {
-  const steps = r.steps || [];
+  const base = r.servings || servings;
+  const ratio = base ? servings / base : 1;
+  const steps = (r.steps || []).map((t) => scaleText(t, ratio));
   const last = steps.length - 1;
   const [step, setStep] = React.useState(0);
   const dialogRef = React.useRef(null);
   const stepRef = React.useRef(null);
-  const base = r.servings || servings;
-  const lines = (r.ingredients || []).map((l) => scaleIngredient(l, base ? servings / base : 1));
+  const lines = (r.ingredients || []).map((l) => scaleIngredient(l, ratio));
   const atEnd = step >= last;
   const recipeHref = "#" + r.slug;
 

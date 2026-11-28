@@ -1,6 +1,6 @@
 import React from "react";
 import { ChevronLeft, Minus, Plus, Info, Pencil } from "lucide-react";
-import { scaleIngredient, parseMinutes, totalMinutes, fmtMinutes, isNew, fmtAdded } from "../lib/recipes.js";
+import { scaleIngredient, scaleText, parseMinutes, totalMinutes, fmtMinutes, isNew, fmtAdded } from "../lib/recipes.js";
 import { Photo, FavButton } from "./shared.jsx";
 
 export function Stepper({ value, min = 1, max = 50, onChange, unit }) {
@@ -40,7 +40,7 @@ export default function RecipePage({ recipe: r, servings, setServings, checked, 
   const base = r.servings || servings;
   const ratio = base ? servings / base : 1;
   const lines = (r.ingredients || []).map((l) => scaleIngredient(l, ratio));
-  const steps = r.steps || [];
+  const steps = (r.steps || []).map((t) => scaleText(t, ratio));
   const prep = parseMinutes(r.prepTime);
   const cook = parseMinutes(r.cookTime);
 
@@ -106,7 +106,7 @@ export default function RecipePage({ recipe: r, servings, setServings, checked, 
                     Scaled from {base} · reset
                   </button>
                 ) : (
-                  <div className="cb-caption">Amounts rescale as you change this</div>
+                  <div className="cb-caption">Amounts in ingredients and steps rescale</div>
                 )}
               </div>
               <Stepper value={servings} onChange={setServings} unit={servings === 1 ? "serving" : "servings"} />

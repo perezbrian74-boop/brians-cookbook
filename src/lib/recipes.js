@@ -40,12 +40,14 @@ const UF = {
   "⅛": 0.125, "⅜": 0.375, "⅝": 0.625, "⅞": 0.875,
   "⅕": 0.2, "⅖": 0.4, "⅗": 0.6, "⅘": 0.8,
 };
-const NUM = "(?:\\d+\\s*\\/\\s*\\d+|\\d+(?:\\.\\d+)?\\s*[½¼¾⅓⅔⅛⅜⅝⅞⅕⅖⅗⅘]?|[½¼¾⅓⅔⅛⅜⅝⅞⅕⅖⅗⅘])";
+const NUM = "(?:\\d+\\s+\\d+\\s*\\/\\s*\\d+|\\d+\\s*\\/\\s*\\d+|\\d+(?:\\.\\d+)?(?:\\s*[½¼¾⅓⅔⅛⅜⅝⅞⅕⅖⅗⅘])?|[½¼¾⅓⅔⅛⅜⅝⅞⅕⅖⅗⅘])";
 const LEAD = new RegExp("^\\s*(" + NUM + ")(\\s*[–-]\\s*(" + NUM + "))?");
 
 function parseNum(t) {
   if (!t) return NaN;
   t = t.trim();
+  const mixed = t.match(/^(\d+)\s+(\d+)\s*\/\s*(\d+)$/);
+  if (mixed) return +mixed[1] + +mixed[2] / +mixed[3];
   if (/^\d+\s*\/\s*\d+$/.test(t)) {
     const [a, b] = t.split("/");
     return parseInt(a, 10) / parseInt(b, 10);
@@ -74,19 +76,75 @@ export function niceQty(n) {
   return (w > 0 ? String(w) : "") + f;
 }
 
-/** Scale the leading quantity of an ingredient line; leave the rest alone. */
+// Measuring units whose amounts follow servings. Times, temperatures and sizes
+// ("2 inches", "400°F", "10 min") are left alone.
+const UNIT = "(?:cups?|c\\.|tbsp|tablespoons?|tsp|teaspoons?|fl\\.?\\s*oz|oz|ounces?|lbs?|pounds?|pints?|quarts?|gallons?|sticks?|cans?|cloves?)";
+const AMOUNT = new RegExp("(^|[^\\w.\\/½¼¾⅓⅔⅛⅜⅝⅞⅕⅖⅗⅘])(" + NUM + ")(?:(\\s*[–-]\\s*)(" + NUM + "))?(\\s*)(" + UNIT + ")(?![\\w-])", "g");
+const PLURAL = { cup: "cups", tablespoon: "tablespoons", teaspoon: "teaspoons", ounce: "ounces", lb: "lbs", pound: "pounds", pint: "pints", quart: "quarts", gallon: "gallons", stick: "sticks", can: "cans", clove: "cloves" };
+const SINGULAR = Object.fromEntries(Object.entries(PLURAL).map(([a, b]) => [b, a]));
+
+/** Match the unit word to the new amount ("1 cup" → "2 cups", "2 cups" → "1 cup"). */
+function fitUnit(unit, n) {
+  const low = unit.toLowerCase();
+  if (n > 1 && PLURAL[low]) return PLURAL[low];
+  if (n <= 1 && SINGULAR[low]) return SINGULAR[low];
+  return unit;
+}
+
+function scaleRange(a, b, ratio) {
+  const x = parseNum(a);
+  if (!isFinite(x) || x <= 0) return null;
+  const top = b != null ? parseNum(b) : NaN;
+  const hi = isFinite(top) ? top * ratio : x * ratio;
+  return { text: niceQty(x * ratio) + (isFinite(top) ? "–" + niceQty(top * ratio) : ""), n: hi };
+}
+
+// "about 1 tsp into each date", "1 lb per person": a per-item amount, not a total.
+const PER_ITEM = /^[^,.;:()]{0,30}?\b(each|per|apiece)\b/i;
+// A step that states its own yield ("batch (~20 servings)") is a fixed-size batch.
+const OWN_YIELD = /\bbatch\b|\d\s*servings\b/i;
+
+/** Scale every "amount + measuring unit" in a sentence, e.g. a method step. */
+export function scaleText(text, ratio) {
+  if (!text || ratio === 1 || OWN_YIELD.test(text)) return text;
+  return text.replace(AMOUNT, (all, pre, a, dash, b, sp, unit, at, whole) => {
+    if (PER_ITEM.test(whole.slice(at + all.length))) return all;
+    const s = scaleRange(a, b, ratio);
+    return s ? pre + s.text + sp + fitUnit(unit, s.n) : all;
+  });
+}
+
+// Scale unit amounts outside parentheses, so per-item sizes like "(8 oz)" or
+// "(about 1 lb each)" stay put. A "divided (…)" breakdown does scale.
+function scaleRest(rest, ratio) {
+  let out = "";
+  let last = 0;
+  for (const m of rest.matchAll(/\([^)]*\)/g)) {
+    const before = rest.slice(last, m.index);
+    out += scaleText(before, ratio);
+    out += /divided[\s,]*$/i.test(out) ? scaleText(m[0], ratio) : m[0];
+    last = m.index + m[0].length;
+  }
+  return out + scaleText(rest.slice(last), ratio);
+}
+
+/**
+ * Scale an ingredient line: the leading quantity (with an optional "Section: " label in
+ * front), plus any other measured amounts in the line ("beaten with 1 tbsp water").
+ */
 export function scaleIngredient(line, ratio) {
   if (!line || ratio === 1) return line;
-  const m = line.match(LEAD);
-  if (!m) return line;
-  const a = parseNum(m[1]);
-  if (!isFinite(a) || a <= 0) return line;
-  let repl = niceQty(a * ratio);
-  if (m[3]) {
-    const b = parseNum(m[3]);
-    if (isFinite(b)) repl += "–" + niceQty(b * ratio);
-  }
-  return repl + line.slice(m[0].length);
+  const label = line.match(/^[^:\d]{1,40}:\s*(?=[\d½¼¾⅓⅔⅛⅜⅝⅞⅕⅖⅗⅘])/);
+  const head = label ? label[0] : "";
+  const body = line.slice(head.length);
+  const m = body.match(LEAD);
+  if (!m) return head + scaleRest(body, ratio);
+  const s = scaleRange(m[1], m[3], ratio);
+  if (!s) return line;
+  let rest = body.slice(m[0].length);
+  const u = rest.match(new RegExp("^(\\s*)(" + UNIT + ")(?![\\w-])"));
+  if (u) rest = u[1] + fitUnit(u[2], s.n) + rest.slice(u[0].length);
+  return head + s.text + scaleRest(rest, ratio);
 }
 
 // ── Time ─────────────────────────────────────────────────────────
