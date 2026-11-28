@@ -819,6 +819,16 @@ a { color: inherit; }
 }
 .cb-landing__fig { position: absolute; bottom: 0; left: 50%; height: 100%; transform: translateX(-50%); }
 .cb-landing__fig svg { display: block; height: 100%; width: auto; }
+/* Sketch in from the top (same pen stroke as the sign-off), then steam curls off the pan. */
+.cb-landing__fig svg { overflow: visible; }
+.cb-landing__svg { clip-path: inset(0 0 100% 0); }
+.is-on .cb-landing__svg { animation: cb-draw 1.4s cubic-bezier(.6, .05, .3, 1) forwards; }
+.cb-steam { transform-box: view-box; transform-origin: 765px 640px; }
+.is-on .cb-steam { animation: cb-steam 3.6s ease-in-out 1.4s infinite; }
+@keyframes cb-steam {
+  0%, 100% { transform: translateY(0) skewX(0); opacity: 1; }
+  50% { transform: translateY(-16px) skewX(-5deg); opacity: .45; }
+}
 
 .cb-landing__cue {
   position: absolute;
@@ -946,4 +956,6 @@ a { color: inherit; }
   .cb-recipe:hover { transform: none; }
   .cb-ai-status { animation: none; }
   .cb-landing__cue svg { animation: none; }
+  .cb-landing__svg { clip-path: none; }
+  .is-on .cb-landing__svg, .is-on .cb-steam { animation: none !important; }
 }

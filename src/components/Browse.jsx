@@ -70,7 +70,7 @@ export default function Browse({ recipes: RECIPES, favs, onToggleFav, isOwner })
     <div className="cb-page">
       <header className="cb-top">
         <div className="cb-wrap cb-top__inner">
-          <a className="cb-brand" href="#">Brian's Cookbook</a>
+          <a className="cb-brand" href="#">Brian Appétit</a>
           <label className="cb-search">
             <Search aria-hidden="true" size={18} strokeWidth={2} />
             <span className="cb-sr">Search recipes</span>

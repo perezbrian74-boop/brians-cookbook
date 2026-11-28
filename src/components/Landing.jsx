@@ -12,6 +12,13 @@ export function scrollToRecipes() {
 
 /** The welcome screen at the top of the browse page. Scrolling down leads into the recipes. */
 export default function Landing({ count }) {
+  // Start the sketch-in once the page has painted, so it plays on arrival.
+  const [on, setOn] = React.useState(false);
+  React.useEffect(() => {
+    const id = requestAnimationFrame(() => setOn(true));
+    return () => cancelAnimationFrame(id);
+  }, []);
+
   return (
     <section className="cb-landing" aria-labelledby="landing-title">
       <div className="cb-wrap cb-landing__inner">
@@ -28,7 +35,7 @@ export default function Landing({ count }) {
             </button>
           </div>
         </div>
-        <div className="cb-landing__art">
+        <div className={"cb-landing__art" + (on ? " is-on" : "")}>
           <span className="cb-landing__disc" />
           <span className="cb-landing__fig" dangerouslySetInnerHTML={{ __html: paella }} />
         </div>

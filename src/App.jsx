@@ -68,8 +68,8 @@ export default function App() {
     lastView.current = route.view;
     window.scrollTo(0, route.view === "browse" ? browseScroll.current : 0);
     const r = slug && bySlug.get(slug);
-    document.title = route.view === "add" ? "Add a recipe · Brian's Cookbook"
-      : r ? `${r.title} · Brian's Cookbook` : "Brian's Cookbook";
+    document.title = route.view === "add" ? "Add a recipe · Brian Appétit"
+      : r ? `${r.title} · Brian Appétit` : "Brian Appétit";
   }, [route.view, slug]); // eslint-disable-line react-hooks/exhaustive-deps
 
   function toggleFav(id) {

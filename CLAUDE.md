@@ -45,7 +45,7 @@ its id to `scripts/photo-assets.json` (the build stops if one is missing).
 
 ## Hosting and sync
 
-- **www.brianappetite.com** (apex redirects to www; old brianscookbook.com redirects here via
+- **www.brianappetite.com** (site name "Brian Appétit") (apex redirects to www; old brianscookbook.com redirects here via
   `vercel.json`) — Vercel project `brians-cookbook` in team
   "perezbrian74-gmailcom's projects", linked to GitHub `perezbrian74-boop/brians-cookbook`.
   Every push to `main` deploys (Vite preset: `npm run build` → `dist`).
