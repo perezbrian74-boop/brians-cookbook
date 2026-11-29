@@ -1,5 +1,53 @@
 [
   {
+    "id": 63,
+    "slug": "sol-y-sombra",
+    "title": "Sol y Sombra (Mazamorra Morada + Arroz con Leche)",
+    "cuisine": "Peruvian",
+    "tags": [
+      "dessert",
+      "pudding",
+      "purple corn",
+      "make ahead",
+      "nut-free"
+    ],
+    "prepTime": "20 min",
+    "cookTime": "1 hr 15 min",
+    "servings": 8,
+    "ingredients": [
+      "1 lb dried purple corn (maíz morado), cobs broken in half",
+      "10 cups water, for the corn",
+      "½ pineapple, peel and core reserved, flesh diced",
+      "1 green apple or quince, quartered",
+      "4 cinnamon sticks, divided",
+      "10 whole cloves, divided",
+      "1 cup sugar",
+      "1 cup chopped dried fruit (prunes, dried apricots, dried peaches)",
+      "½ cup sweet potato starch (chuño de camote) or cornstarch",
+      "1 cup cold water, for the starch",
+      "1 lime, juiced",
+      "1 cup white rice (not instant)",
+      "3 cups water, for the rice",
+      "1 strip orange peel",
+      "1 can (12 oz) evaporated milk",
+      "1 can (14 oz) sweetened condensed milk",
+      "¼ cup raisins",
+      "1 tbsp pisco or port (optional)",
+      "1 tsp ground cinnamon, for dusting"
+    ],
+    "steps": [
+      "Boil the purple corn. In a big pot, combine the purple corn, 10 cups water, the pineapple peel and core, the apple or quince, 2 cinnamon sticks and half the cloves. Bring to a boil, then simmer uncovered until the liquid is deep purple and reduced to about 6 to 7 cups, about 45 minutes.",
+      "Strain and sweeten. Strain out the solids and return the purple liquid to the pot. Add the sugar, dried fruit and diced pineapple. Simmer until the dried fruit softens, about 10 minutes.",
+      "Thicken the mazamorra. Whisk the starch into the cold water until smooth. Stream it into the simmering pot while stirring constantly, and keep stirring until glossy and thick like loose pudding, about 5 minutes.",
+      "Finish with lime. Take it off the heat and stir in the lime juice. It keeps thickening as it cools.",
+      "Cook the rice. Meanwhile, in another pot, combine the rice, 3 cups water, the remaining 2 cinnamon sticks, the remaining cloves and the orange peel. Cover and simmer until the rice is very soft and most of the water is absorbed, about 20 minutes.",
+      "Make it creamy. Pull out the cinnamon, cloves and peel. Stir in the evaporated milk, condensed milk and raisins. Cook on low, stirring often so it doesn't stick, until thick and creamy, about 15 minutes. Stir in the pisco or port at the end if using.",
+      "Plate sun and shade. Spoon arroz con leche into one half of each bowl and mazamorra into the other half. Dust the rice side with ground cinnamon. Serve warm or chilled."
+    ],
+    "notes": "Sol y sombra means \"sun and shade\": white arroz con leche (sun) next to purple mazamorra (shade). Find maíz morado at Latin markets or online. Both halves thicken in the fridge; loosen the rice with a splash of milk. Keeps 3 to 4 days, so it's a great make-ahead dessert. Naturally nut-free, but check dried fruit labels for tree-nut cross-contact.",
+    "addedAt": "2026-11-29T01:25:00.000Z"
+  },
+  {
     "id": 62,
     "slug": "skillet-chicken-potpie",
     "title": "Skillet Chicken Potpie",
