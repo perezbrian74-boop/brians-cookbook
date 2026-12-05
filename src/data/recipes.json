@@ -2350,5 +2350,81 @@
     ],
     "notes": "A sticky, warmly spiced cherry and port glaze for a holiday ham. Cook time depends on the ham's size: plan on 20 to 25 minutes per pound. Adapted from Alison Wiebe, Rhubarb & Lavender.",
     "addedAt": "2026-12-05T23:00:01.430Z"
+  },
+  {
+    "id": 70,
+    "slug": "maple-roasted-acorn-squash-with-cranberry-sauce",
+    "title": "Maple Roasted Acorn Squash with Cranberry Sauce",
+    "cuisine": "American",
+    "tags": [
+      "squash",
+      "side",
+      "cranberry",
+      "holiday",
+      "vegetarian"
+    ],
+    "prepTime": "15 min",
+    "cookTime": "45 min",
+    "servings": 4,
+    "photo": "photos/maple-roasted-acorn-squash-with-cranberry-sauce.webp",
+    "photoPosition": "50% 60%",
+    "ingredients": [
+      "2 acorn squash",
+      "2 tbsp + 2 tsp butter, divided (2 tbsp melted)",
+      "2 tbsp maple syrup",
+      "Kosher salt, as needed",
+      "3 cups (340 g) cranberries, fresh or frozen",
+      "½ cup sugar",
+      "Zest and juice of 1 orange",
+      "Water, as needed to make ½ cup with the orange juice",
+      "1 cinnamon stick",
+      "¼ tsp kosher salt",
+      "1 cup walnuts, chopped"
+    ],
+    "steps": [
+      "Cut the squash. Heat the oven to 400°F. Halve the squash, scoop out the seeds and pulp, then cut each half in half again. Arrange skin-side down in a lightly greased baking dish (you may need two).",
+      "Roast. Whisk the 2 tbsp melted butter with the maple syrup, brush it over the squash and season with salt. Cover with foil and bake 35 to 45 minutes, until tender.",
+      "Make the cranberry sauce. Zest and juice the orange, then add water to the juice to make ½ cup. In a saucepan, combine the cranberries, sugar, orange zest, juice and water, cinnamon stick and ¼ tsp salt. Bring to a boil over medium-high heat, stirring to dissolve the sugar, then simmer 5 to 7 minutes, until the berries burst and the sauce thickens slightly. Discard the cinnamon stick.",
+      "Toast the walnuts. Melt the remaining 2 tsp butter in a small skillet over medium heat. Add the walnuts and cook, stirring often, until they start to brown, 3 to 5 minutes. Watch closely so they don't burn.",
+      "Serve. Arrange the squash on a platter, spoon the cranberry sauce generously over it and top with the toasted walnuts."
+    ],
+    "notes": "A colourful holiday side: sweet maple squash, tart orange-cranberry sauce and buttery walnuts. Make the cranberry sauce a day ahead if you like. Adapted from Alison Wiebe, Rhubarb & Lavender.",
+    "addedAt": "2026-12-05T23:06:48.425Z"
+  },
+  {
+    "id": 71,
+    "slug": "stout-old-fashioned",
+    "title": "Stout Old Fashioned",
+    "cuisine": "Drinks",
+    "tags": [
+      "cocktail",
+      "scotch",
+      "stout",
+      "whisky",
+      "winter"
+    ],
+    "prepTime": "5 min",
+    "cookTime": "20 min",
+    "servings": 1,
+    "photo": "photos/stout-old-fashioned.webp",
+    "photoPosition": "50% 80%",
+    "ingredients": [
+      "Syrup: 1 can (440 ml) stout beer",
+      "Syrup: 1 cup demerara sugar (or brown sugar)",
+      "2 oz scotch whisky",
+      "½ oz stout demerara syrup",
+      "2–3 dashes whisky barrel-aged bitters",
+      "2 oz stout beer, for the foam",
+      "Whole nutmeg, to garnish"
+    ],
+    "steps": [
+      "Make the syrup. Bring the stout to a light boil in a medium saucepan over medium-high heat, then lower to a simmer. Watch it early on, since it can foam over; skim off excess foam with a ladle. Simmer until reduced to 1 cup, 15 to 20 minutes.",
+      "Sweeten and cool. Stir in the demerara sugar until dissolved, take it off the heat and let it cool before using.",
+      "Stir the drink. Fill a rocks glass with ice. Add ice to a shaker or mixing glass with the scotch, ½ oz syrup and bitters, stir 5 to 10 seconds, then strain over the ice.",
+      "Foam the stout. Froth the 2 oz stout in a tall glass with a milk frother until thick (or whisk it in a small bowl). Spoon the foam over the cocktail.",
+      "Garnish. Grate fresh nutmeg over the top and serve."
+    ],
+    "notes": "Scotch and a rich, malty stout syrup with a foamy stout cap, a cozy pub-night old fashioned. The syrup makes enough for lots of drinks and keeps 2 to 3 weeks in the fridge. Adapted from Alison Wiebe, Rhubarb & Lavender.",
+    "addedAt": "2026-12-05T23:06:48.425Z"
   }
 ]
