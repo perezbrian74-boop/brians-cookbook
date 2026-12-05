@@ -2361,5 +2361,43 @@
     ],
     "notes": "Scotch and a rich, malty stout syrup with a foamy stout cap, a cozy pub-night old fashioned. The syrup makes enough for lots of drinks and keeps 2 to 3 weeks in the fridge. Adapted from Alison Wiebe, Rhubarb & Lavender.",
     "addedAt": "2026-12-05T23:06:48.425Z"
+  },
+  {
+    "id": 72,
+    "slug": "icelandic-dark-rye-bread",
+    "title": "Icelandic Dark Rye Bread (Dökkt Rúgbrauð)",
+    "cuisine": "Icelandic",
+    "tags": [
+      "bread",
+      "rye",
+      "baking",
+      "make ahead",
+      "nut-free"
+    ],
+    "prepTime": "15 min",
+    "cookTime": "8 hr",
+    "servings": 16,
+    "photo": "photos/icelandic-dark-rye-bread.webp",
+    "photoPosition": "50% 40%",
+    "ingredients": [
+      "3 cups dark rye flour",
+      "1½ cups whole wheat flour",
+      "4 tsp baking powder",
+      "2 tsp kosher salt",
+      "1 tsp baking soda",
+      "2 cups buttermilk",
+      "1 cup golden syrup (e.g. Lyle's)",
+      "2 tbsp unsalted butter, for the pans and for serving"
+    ],
+    "steps": [
+      "Prep the oven and pans. Heat the oven to 200°F. Grease two loaf pans well with butter, saving the rest for serving.",
+      "Mix the dry. In a large bowl, whisk the rye flour, whole wheat flour, baking powder, salt and baking soda.",
+      "Add the wet. Stir in the buttermilk and golden syrup until you have a smooth, sticky dough. It'll look more like a thick batter than bread dough.",
+      "Pan and cover. Divide the dough between the pans, smooth the tops and cover each tightly with foil. A tight seal keeps the loaves from drying out.",
+      "Slow bake. Bake low and slow until cooked through, about 8 hours.",
+      "Cool and unmold. Let the loaves cool a bit, then turn them out. Cool completely before slicing so the crumb sets."
+    ],
+    "notes": "Dense, crustless, slightly sweet rye bread that slow-bakes the way it used to bake in hot-spring ground. Makes 2 loaves (about 16 slices). Slice it thin and eat it with good salted butter, smoked salmon, pickled herring or a soft-boiled egg. Wrapped up, it keeps for days and freezes well. If you can't find golden syrup, honey plus a little molasses gets you close. The recipe has no nuts, but check your flour and syrup labels for cross-contact warnings. Based on Nanna Rögnvaldardóttir's recipe.",
+    "addedAt": "2026-12-05T23:15:02.814Z"
   }
 ]
