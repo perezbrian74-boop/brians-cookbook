@@ -2258,5 +2258,56 @@
     ],
     "notes": "Foil-wrapped and baked low and slow until tender, then glazed under the broiler with a homemade sweet and spicy BBQ sauce. Use ¼ tsp cayenne in the rub and sauce for mild, ½ tsp for more heat. Adapted from Alison Wiebe, Rhubarb & Lavender.",
     "addedAt": "2026-12-05T14:05:43.987Z"
+  },
+  {
+    "id": 68,
+    "slug": "spiced-lamb-stew",
+    "title": "Spiced Lamb Stew",
+    "cuisine": "British",
+    "tags": [
+      "lamb",
+      "stew",
+      "braise",
+      "one-pot",
+      "dinner"
+    ],
+    "prepTime": "25 min",
+    "cookTime": "2 hr 30 min",
+    "servings": 6,
+    "photo": "photos/spiced-lamb-stew.webp",
+    "ingredients": [
+      "3–3½ lb boneless lamb shoulder or leg",
+      "2 tbsp olive oil, plus extra as needed",
+      "2 large onions, diced",
+      "2 garlic cloves, minced",
+      "1 tsp kosher salt, plus extra as needed",
+      "½ tsp ground mace",
+      "¼ tsp ground cloves",
+      "¼ tsp black pepper",
+      "1 cup red wine",
+      "3 cups beef broth, plus extra as needed",
+      "3 sprigs fresh parsley",
+      "4 sprigs fresh thyme",
+      "2 bay leaves",
+      "1 cinnamon stick",
+      "2–3 turnips",
+      "3–4 carrots",
+      "¼ cup cornstarch",
+      "⅓ cup water or more beef broth",
+      "¼ cup chopped fresh parsley",
+      "2 tbsp chopped fresh mint (optional)"
+    ],
+    "steps": [
+      "Prep the lamb. Trim off any large pieces of fat and silver skin, cut the meat into 1-inch chunks and pat dry.",
+      "Brown the lamb. Heat the olive oil in a Dutch oven over medium-high heat. Sear the lamb a few pieces at a time without crowding, browning both sides. Move to a plate and repeat, adding a little more oil if the pot looks dry.",
+      "Cook the aromatics. Turn the heat to medium-low. Sauté the onion a couple of minutes until it starts to brown, add the garlic for 1 minute, then the salt, mace, cloves and pepper for 1 minute more, until fragrant.",
+      "Deglaze. Turn the heat back to medium-high and pour in the red wine, scraping up the browned bits. Return the lamb and any juices to the pot.",
+      "Add the herbs and broth. Tie the parsley sprigs, thyme and bay leaves together with twine to make a bouquet garni. Add it with the cinnamon stick, then pour in the broth, adding more if needed so the lamb is just barely covered.",
+      "Simmer. Bring to a simmer, turn the heat to low and skim off any foam and fat. Cover and cook at a very low simmer for 1½ to 2 hours, until very tender, skimming as needed.",
+      "Add the vegetables. While the lamb cooks, peel the turnips and cut into small wedges; peel and slice the carrots. When the lamb is tender, add them and cook 10 to 15 minutes more, until tender.",
+      "Thicken and finish. Skim off any fat and bring to a boil. Taste and adjust the seasoning. Stir the cornstarch into the water to make a slurry, add it to the pot and boil until thickened. Stir in the chopped parsley and mint."
+    ],
+    "notes": "Warmly spiced with mace, cloves and cinnamon, with turnips and carrots added at the end so they stay just tender. Adapted from Alison Wiebe, Rhubarb & Lavender.",
+    "addedAt": "2026-12-05T22:52:15.740Z"
   }
 ]
