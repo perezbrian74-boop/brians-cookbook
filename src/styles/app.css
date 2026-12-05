@@ -272,6 +272,7 @@ a { color: inherit; }
 .cb-fav:hover { color: var(--dl-ink); }
 .cb-fav:active { transform: scale(0.94); }
 .cb-fav[aria-pressed="true"] { color: var(--dl-blue); background: var(--dl-blue-tint); }
+.cb-fav.is-done { color: var(--dl-green); }
 
 /* ── Tags and meta ──────────────────────────────────────────── */
 .cb-tags { display: flex; flex-wrap: wrap; gap: var(--dl-s-2); }

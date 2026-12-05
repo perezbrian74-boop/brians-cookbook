@@ -1,7 +1,7 @@
 import React from "react";
 import { ChevronLeft, Minus, Plus, Info, Pencil } from "lucide-react";
 import { scaleIngredient, scaleText, parseMinutes, totalMinutes, fmtMinutes, isNew, fmtAdded } from "../lib/recipes.js";
-import { Photo, FavButton } from "./shared.jsx";
+import { Photo, FavButton, ShareButton } from "./shared.jsx";
 
 export function Stepper({ value, min = 1, max = 50, onChange, unit }) {
   return (
@@ -55,6 +55,7 @@ export default function RecipePage({ recipe: r, servings, setServings, checked, 
                 <Pencil aria-hidden="true" size={15} strokeWidth={2} />Edit
               </a>
             )}
+            <ShareButton recipe={r} />
             <FavButton active={isFav} onClick={onToggleFav} title={r.title} />
           </div>
         </div>
