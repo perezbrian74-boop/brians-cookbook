@@ -2206,5 +2206,57 @@
     ],
     "notes": "Slow-roasted with ale until meltingly tender, then brushed with a sweet and tangy honey mustard glaze until deeply caramelized. To make it non-alcoholic, use part apple juice and part water in the roasting pan, and ½ cup apple juice in the glaze instead of beer. Adapted from Alison Wiebe, Rhubarb & Lavender.",
     "addedAt": "2026-12-05T02:59:41.519Z"
+  },
+  {
+    "id": 67,
+    "slug": "sweet-and-spicy-oven-baked-ribs",
+    "title": "Sweet and Spicy Oven Baked Ribs",
+    "cuisine": "American",
+    "tags": [
+      "pork",
+      "ribs",
+      "bbq",
+      "oven",
+      "spicy",
+      "dinner"
+    ],
+    "prepTime": "15 min",
+    "cookTime": "3 hr",
+    "servings": 4,
+    "photo": "photos/sweet-and-spicy-oven-baked-ribs.webp",
+    "photoPosition": "50% 55%",
+    "ingredients": [
+      "2 slabs pork ribs (baby back, spare or St. Louis cut)",
+      "½ cup brown sugar, for the rub",
+      "1½ tbsp kosher salt, for the rub",
+      "2 tsp smoked paprika, for the rub",
+      "2 tsp onion powder, for the rub",
+      "1 tsp garlic powder, for the rub",
+      "1 tsp cumin, for the rub",
+      "¼–½ tsp cayenne pepper, for the rub",
+      "½ tsp black pepper, for the rub",
+      "Nonstick spray, for the foil",
+      "1 cup ketchup, for the sauce",
+      "¼ cup brown sugar, for the sauce",
+      "3 tbsp apple cider vinegar, for the sauce",
+      "1 tsp Worcestershire sauce, for the sauce",
+      "1½ tsp kosher salt, for the sauce",
+      "½ tsp smoked paprika, for the sauce",
+      "½ tsp garlic powder, for the sauce",
+      "½ tsp onion powder, for the sauce",
+      "¼–½ tsp cayenne pepper, for the sauce",
+      "¼ tsp black pepper, for the sauce"
+    ],
+    "steps": [
+      "Rub the ribs. Heat the oven to 275°F. In a small bowl, mix the rub ingredients. Pat the ribs dry with paper towels. For each rack, layer two long pieces of foil and spray with nonstick spray. Rub each rack all over and set it bone-side down on the foil.",
+      "Wrap tightly. Bring the long sides of the foil up and roll them down together tightly, then roll up the ends. Don’t tuck the ends under the ribs, or the juices can leak out and burn on the pan.",
+      "Bake low and slow. Set the wrapped ribs on a baking sheet and bake 2½ to 3 hours. Start checking at 2½ hours, then every 15 minutes, until the meat is very tender and pulls easily from the bones.",
+      "Make the sauce. While the ribs bake, whisk all the sauce ingredients in a medium saucepan and cook over medium-low heat for 3 to 4 minutes, stirring often.",
+      "Sauce the backs. When the ribs are done, switch the oven to broil. Unwrap the ribs and carefully move them to a parchment-lined baking sheet, bone-side up. Brush the backs generously with sauce.",
+      "Broil. Broil 2 to 4 minutes, until the sauce starts to caramelize. Flip, brush the tops generously, and broil 2 to 4 minutes more. Watch closely so they don’t burn.",
+      "Cut and serve. Slice between the bones into big portions or single ribs, and serve with the rest of the sauce."
+    ],
+    "notes": "Foil-wrapped and baked low and slow until tender, then glazed under the broiler with a homemade sweet and spicy BBQ sauce. Use ¼ tsp cayenne in the rub and sauce for mild, ½ tsp for more heat. Adapted from Alison Wiebe, Rhubarb & Lavender.",
+    "addedAt": "2026-12-05T14:05:43.987Z"
   }
 ]
