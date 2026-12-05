@@ -2309,5 +2309,46 @@
     ],
     "notes": "Warmly spiced with mace, cloves and cinnamon, with turnips and carrots added at the end so they stay just tender. Adapted from Alison Wiebe, Rhubarb & Lavender.",
     "addedAt": "2026-12-05T22:52:15.740Z"
+  },
+  {
+    "id": 69,
+    "slug": "spiced-cherry-and-port-glazed-ham",
+    "title": "Spiced Cherry and Port Glazed Ham",
+    "cuisine": "American",
+    "tags": [
+      "ham",
+      "pork",
+      "holiday",
+      "roast",
+      "crowd"
+    ],
+    "prepTime": "15 min",
+    "cookTime": "2 hr",
+    "servings": 8,
+    "photo": "photos/spiced-cherry-and-port-glazed-ham.webp",
+    "photoPosition": "50% 20%",
+    "ingredients": [
+      "1 fully cooked bone-in ham (4 to 6 lb)",
+      "¼ cup butter",
+      "½ cup cherry preserves",
+      "¼ cup brown sugar",
+      "¼ cup honey",
+      "2 tbsp Dijon mustard",
+      "2 tbsp port wine",
+      "1 tsp lemon juice",
+      "½ tsp kosher salt",
+      "½ tsp ground cinnamon",
+      "¼ tsp ground cloves",
+      "¼ tsp black pepper"
+    ],
+    "steps": [
+      "Prep the ham. Heat the oven to 325°F. Cut off the rind, set the ham on a rack in a roasting pan and score the fat in a crosshatch. Pour about 1 cup water into the pan. Lay parchment over the ham, then cover the whole pan tightly with foil.",
+      "Bake. Bake 20 to 25 minutes per pound, until the ham reaches 140°F inside.",
+      "Make the glaze. Melt the butter in a small saucepan over medium heat. Add the cherry preserves, brown sugar, honey, mustard, port, lemon juice, salt, cinnamon, cloves and pepper and whisk until smooth. Bring to a boil, simmer a few minutes, then set aside.",
+      "Glaze. When the ham reaches 130°F, remove the foil and parchment and brush on a thick layer of glaze. Roast uncovered 10 minutes, then brush on another layer. Repeat until the ham reaches 140°F and the glaze starts to caramelize.",
+      "Rest. Tent the ham with foil and let it rest until you're ready to serve."
+    ],
+    "notes": "A sticky, warmly spiced cherry and port glaze for a holiday ham. Cook time depends on the ham's size: plan on 20 to 25 minutes per pound. Adapted from Alison Wiebe, Rhubarb & Lavender.",
+    "addedAt": "2026-12-05T23:00:01.430Z"
   }
 ]
