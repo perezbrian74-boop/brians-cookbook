@@ -2119,5 +2119,52 @@
     ],
     "notes": "Chuck braised low and slow in red wine with bacon, mushrooms and pearl onions, all in one enameled Dutch oven. Best made a day ahead: chill it overnight, lift off the hardened fat, and reheat gently. Use a wine you’d actually drink. Nut-free.",
     "addedAt": "2026-12-05T02:46:37.673Z"
+  },
+  {
+    "id": 65,
+    "slug": "roasted-tomato-soup",
+    "title": "Rich Oven-Roasted Tomato Soup",
+    "cuisine": "Italian",
+    "tags": [
+      "soup",
+      "tomato",
+      "comfort food",
+      "make ahead",
+      "sheet pan",
+      "nut-free"
+    ],
+    "prepTime": "15 min",
+    "cookTime": "1 hr 25 min",
+    "servings": 6,
+    "photo": "photos/roasted-tomato-soup.webp",
+    "photoPosition": "50% 65%",
+    "ingredients": [
+      "4 lb Roma tomatoes, halved lengthwise",
+      "1 yellow onion, cut into thick wedges",
+      "1 whole head of garlic, top sliced off",
+      "4 tbsp olive oil, plus a little for the garlic",
+      "2 tsp kosher salt, plus more to taste",
+      "1 tsp black pepper",
+      "1 tsp sugar",
+      "¼ tsp red pepper flakes",
+      "3 tbsp butter, divided",
+      "2 tbsp tomato paste",
+      "3 cups chicken or vegetable stock",
+      "1 Parmesan rind (about 3 inches)",
+      "1 cup fresh basil leaves, plus more to serve",
+      "½ cup heavy cream",
+      "1 tsp balsamic vinegar"
+    ],
+    "steps": [
+      "Prep the pan. Heat the oven to 425°F. Arrange the tomatoes cut-side up on a rimmed sheet pan with the onion wedges. Drizzle the garlic head with a little oil, wrap it loosely in foil, and set it on the pan.",
+      "Season. Drizzle everything with the 4 tbsp olive oil and sprinkle with the salt, pepper, sugar and red pepper flakes.",
+      "Roast hard. Roast until the tomatoes are collapsed and charred at the edges, about 50 minutes. Those dark spots are where the deep flavor comes from, so don’t pull them early.",
+      "Build the base. Melt 2 tbsp butter in a Dutch oven over medium heat. Add the tomato paste and cook about 2 minutes, until it darkens to brick red.",
+      "Simmer. Squeeze the roasted garlic cloves into the pot. Add the tomatoes, onion and all the pan juices, scraping the sheet pan to get every browned bit. Add the stock and Parmesan rind. Simmer uncovered, stirring now and then, about 25 minutes.",
+      "Blend. Fish out the Parmesan rind. Add the basil, then blend with an immersion blender until very smooth.",
+      "Finish. Over low heat, stir in the cream, balsamic vinegar and the last 1 tbsp butter. Taste for salt, and serve topped with torn basil and a drizzle of olive oil."
+    ],
+    "notes": "Slow-roasted tomatoes and a whole head of garlic, simmered with a Parmesan rind and finished with cream and butter. Too acidic? Add another pinch of sugar or a splash more cream. Too thick? Thin it with stock. It keeps 4 days in the fridge and gets better by day two. Nut-free, but if you top it with store-bought pesto, check the label, since most contain pine nuts or other nuts.",
+    "addedAt": "2026-12-05T02:54:32.064Z"
   }
 ]
