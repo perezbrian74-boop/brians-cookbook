@@ -2068,5 +2068,56 @@
       "Serve right away."
     ],
     "notes": "Don't overcook it — you want a little bite left in the stalks. The char is flavor, don't be scared of it. You can swap chili flakes for a drizzle of chili oil if you want a smoother heat."
+  },
+  {
+    "id": 64,
+    "slug": "beef-bourguignon",
+    "title": "Beef Bourguignon",
+    "cuisine": "French",
+    "tags": [
+      "beef",
+      "braise",
+      "red wine",
+      "one pot",
+      "make ahead",
+      "dinner",
+      "nut-free"
+    ],
+    "prepTime": "45 min",
+    "cookTime": "3 hr 15 min",
+    "servings": 6,
+    "photo": "photos/beef-bourguignon.webp",
+    "ingredients": [
+      "3 lb beef chuck, cut into 2-inch cubes and patted dry",
+      "6 oz thick-cut bacon, cut into lardons",
+      "2 tsp kosher salt, plus more to taste",
+      "1 tsp black pepper",
+      "2 tbsp olive oil",
+      "3 medium carrots, cut into thick coins",
+      "1 yellow onion, chopped",
+      "4 garlic cloves, smashed",
+      "2 tbsp tomato paste",
+      "3 tbsp all-purpose flour",
+      "1 bottle (750 ml) dry red wine (Pinot Noir or Burgundy)",
+      "2 cups beef stock",
+      "4 sprigs fresh thyme",
+      "2 bay leaves",
+      "3 tbsp butter, divided",
+      "1 lb cremini mushrooms, quartered",
+      "10 oz frozen pearl onions, thawed",
+      "2 tbsp chopped fresh parsley"
+    ],
+    "steps": [
+      "Heat the oven to 325°F. Season the beef with salt and pepper and let it sit out while you cook the bacon.",
+      "Cook the bacon in the Dutch oven over medium heat until crisp, about 8 minutes. Remove it and leave the fat in the pot.",
+      "Add the olive oil and raise the heat to medium-high. Brown the beef in 3 batches, 3–4 minutes per side, until deeply browned. Don’t crowd the pot. Set it aside with the bacon.",
+      "Lower the heat to medium. Cook the carrots and onion until soft, about 6 minutes. Add the garlic and tomato paste and cook 2 minutes, until the paste darkens.",
+      "Sprinkle in the flour and stir 1 minute. Pour in the wine and scrape up all the browned bits. Simmer 5 minutes.",
+      "Return the beef and bacon. Add the stock, thyme and bay leaves. The liquid should almost cover the meat. Bring to a simmer, cover, and braise in the oven 2½–3 hours, until fork-tender.",
+      "About 30 minutes before it’s done, brown the mushrooms in 2 tbsp butter in a skillet over medium-high heat. Add the pearl onions and cook until golden.",
+      "Remove the thyme and bay leaves. Stir in the mushrooms, onions and the last 1 tbsp butter. If the sauce is thin, simmer it uncovered on the stove for 10 minutes. Season to taste and top with parsley."
+    ],
+    "notes": "Chuck braised low and slow in red wine with bacon, mushrooms and pearl onions, all in one enameled Dutch oven. Best made a day ahead: chill it overnight, lift off the hardened fat, and reheat gently. Use a wine you’d actually drink. Nut-free.",
+    "addedAt": "2026-12-05T02:46:37.673Z"
   }
 ]
