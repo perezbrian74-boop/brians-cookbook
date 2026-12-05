@@ -2166,5 +2166,45 @@
     ],
     "notes": "Slow-roasted tomatoes and a whole head of garlic, simmered with a Parmesan rind and finished with cream and butter. Too acidic? Add another pinch of sugar or a splash more cream. Too thick? Thin it with stock. It keeps 4 days in the fridge and gets better by day two. Nut-free, but if you top it with store-bought pesto, check the label, since most contain pine nuts or other nuts.",
     "addedAt": "2026-12-05T02:54:32.064Z"
+  },
+  {
+    "id": 66,
+    "slug": "honey-mustard-beer-glazed-ham",
+    "title": "Honey Mustard Beer Glazed Ham",
+    "cuisine": "American",
+    "tags": [
+      "pork",
+      "ham",
+      "holiday",
+      "beer",
+      "roast",
+      "crowd"
+    ],
+    "prepTime": "10 min",
+    "cookTime": "3 hr",
+    "servings": 10,
+    "photo": "photos/honey-mustard-beer-glazed-ham.webp",
+    "photoPosition": "50% 12%",
+    "ingredients": [
+      "4–6 lb bone-in ham, shank or butt end",
+      "2 cans beer (½ cup reserved for the glaze)",
+      "2 tbsp butter",
+      "¼ cup grainy mustard",
+      "2 tbsp honey",
+      "¾ tsp kosher salt",
+      "3 tbsp brown sugar",
+      "1 tsp cornstarch"
+    ],
+    "steps": [
+      "Prep the ham. Heat the oven to 325°F. Cut off the skin if there is any, leaving a layer of fat. Set the ham cut-side down on a rack in a roasting pan and score the surface in a shallow crosshatch.",
+      "Add the beer and cover. Measure out ½ cup beer and set it aside for the glaze. Pour the rest into the bottom of the roasting pan. Lay a piece of parchment directly on the ham, then cover the whole pan tightly with foil.",
+      "Roast. Bake until the ham reaches at least 140°F inside, about 2½ to 3 hours.",
+      "Start the glaze. While the ham roasts, combine the reserved ½ cup beer and the butter in a medium saucepan over medium-high heat until the butter melts. Whisk in the mustard, honey and salt.",
+      "Thicken the glaze. In a small bowl, mix the brown sugar and cornstarch until there are no lumps. Bring the glaze to a simmer and quickly whisk in the sugar mixture. Simmer a few minutes more until thickened, then take it off the heat.",
+      "Glaze and caramelize. Once the ham reaches about 130°F, turn the oven up to 400°F. Remove the foil and parchment and brush a thick layer of glaze over the ham. Roast uncovered 10 minutes, then add another layer. Repeat until the ham is at least 140°F inside and well browned and caramelized.",
+      "Rest and serve. Tent the ham with foil and let it rest a few minutes. Slice, arrange on a platter, and spoon some of the pan juices over the top."
+    ],
+    "notes": "Slow-roasted with ale until meltingly tender, then brushed with a sweet and tangy honey mustard glaze until deeply caramelized. To make it non-alcoholic, use part apple juice and part water in the roasting pan, and ½ cup apple juice in the glaze instead of beer. Adapted from Alison Wiebe, Rhubarb & Lavender.",
+    "addedAt": "2026-12-05T02:59:41.519Z"
   }
 ]
