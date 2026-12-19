@@ -1,5 +1,46 @@
 [
   {
+    "id": 76,
+    "slug": "salted-caramel-cookies",
+    "title": "Salted Caramel Cookies",
+    "cuisine": "American",
+    "tags": [
+      "cookies",
+      "caramel",
+      "baking",
+      "dessert"
+    ],
+    "prepTime": "50 min",
+    "cookTime": "30 min",
+    "servings": 20,
+    "photo": "photos/salted-caramel-cookies.webp",
+    "photoPosition": "50% 50%",
+    "ingredients": [
+      "¾ cup unsalted butter, at room temperature",
+      "1 cup light brown sugar",
+      "1 large egg",
+      "1½ tsp vanilla extract",
+      "2 cups all-purpose flour",
+      "¾ tsp baking soda",
+      "½ tsp fine sea salt",
+      "Caramel: 8 oz store-bought soft caramels, unwrapped",
+      "Caramel: 2 tbsp heavy cream",
+      "Flaky sea salt, for topping"
+    ],
+    "steps": [
+      "Prep the oven and pans. Set the racks near the center and heat the oven to 375°F. Line two baking sheets with parchment.",
+      "Cream the butter and sugar. With a stand mixer and the paddle, beat the butter and brown sugar until light and fluffy, 4 to 5 minutes. Add the egg and vanilla and mix until combined, about 1 minute. Scrape down the bowl.",
+      "Add the dry and chill. Mix in the flour, baking soda and fine sea salt until fully combined. Split the dough in half, pat each half into a 1-inch-thick disk, wrap and chill at least 30 minutes.",
+      "Scoop and press. Scoop 1½-tablespoon portions (about 20), roll into balls and space them about 2½ inches apart on the sheets. Press each one about ⅓ inch thick with the bottom of a glass wiped with a damp towel.",
+      "Bake. Bake until the edges are golden, 9 to 11 minutes, rotating the sheets halfway. Err on the side of underbaking so they stay soft. Let cool completely.",
+      "Melt the caramel. Microwave the caramels and cream for 30 to 45 seconds, stir, then keep going in 15-second bursts until smooth, 1 to 2 minutes total. A small saucepan over medium-low heat works too.",
+      "Top the cookies. Spoon a generous teaspoon of caramel onto the center of each cooled cookie and spread it out, leaving a ¼-inch bare edge. Sprinkle with flaky salt. If the caramel thickens as you work, rewarm it in 15-second bursts.",
+      "Let it set. Leave the cookies at room temperature until the caramel sets, about 15 minutes, then serve."
+    ],
+    "notes": "Soft, buttery brown-sugar cookies topped with a chewy layer of salted caramel and flaky salt. Makes about 20. Store-bought soft caramels keep the topping easy and give it a nice chew. By weight: 170 g butter (1½ sticks), 220 g brown sugar, 255 g flour, 225 g caramels. Prep time includes the 30-minute dough chill. Recipe by Erin Jeanne McDowell for NYT Cooking. Photo: Johnny Miller for The New York Times.",
+    "addedAt": "2026-12-19T14:01:37.074Z"
+  },
+  {
     "id": 75,
     "slug": "pistachio-coquito",
     "title": "Pistachio Coquito",
