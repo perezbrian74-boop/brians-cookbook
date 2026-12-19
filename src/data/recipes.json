@@ -1,5 +1,122 @@
 [
   {
+    "id": 75,
+    "slug": "pistachio-coquito",
+    "title": "Pistachio Coquito",
+    "cuisine": "Drinks",
+    "tags": [
+      "coquito",
+      "puerto rican",
+      "rum",
+      "pistachio",
+      "contains tree nuts",
+      "holiday",
+      "gift"
+    ],
+    "prepTime": "15 min",
+    "cookTime": "3 hr",
+    "servings": 8,
+    "photo": "photos/pistachio-coquito.webp",
+    "photoPosition": "50% 60%",
+    "ingredients": [
+      "2 cans (15 oz each) full-fat coconut milk",
+      "1 can (14 oz) sweetened condensed milk",
+      "1½ cups pure pistachio paste",
+      "1 tsp almond extract",
+      "½ tsp kosher salt",
+      "1¼ cups white rum",
+      "¼ cup dark rum",
+      "Ground cinnamon or nutmeg, for serving"
+    ],
+    "steps": [
+      "Blend the base. Blend the coconut milk, condensed milk, pistachio paste, almond extract and salt for about 2 minutes until very smooth. With a small blender, work in batches and whisk it all together at the end.",
+      "Whisk in the rum. Pour into a large bowl and whisk in both rums for about 1 minute.",
+      "Bottle and chill. Funnel into clean bottles, leaving about an inch at the top, seal and chill at least 3 hours.",
+      "Serve. Shake well and dust with cinnamon or nutmeg."
+    ],
+    "notes": "CONTAINS TREE NUTS (pistachio and almond). If you're making other batches too, make this one last, wash the blender, funnel and counters well afterward, and keep these bottles apart from the rest. Makes about 8 cups, enough for 8 eight-ounce gift bottles. Keeps only 1 week in the fridge, so make it no more than a day or two before you hand it out. Light on dark rum on purpose: dark rum covers up the pistachio. The coconut fat firms up when cold; let the bottle sit out 10 minutes, then shake hard. Label bottles with the date made, \"Keep refrigerated\", \"Shake well\", \"Contains alcohol\" and allergens: tree nuts, milk, coconut. Adapted from SheKnows.",
+    "addedAt": "2026-12-19T13:51:12.492Z"
+  },
+  {
+    "id": 74,
+    "slug": "espresso-coquito",
+    "title": "Espresso Coquito",
+    "cuisine": "Drinks",
+    "tags": [
+      "coquito",
+      "puerto rican",
+      "rum",
+      "coffee",
+      "holiday",
+      "make ahead",
+      "gift"
+    ],
+    "prepTime": "15 min",
+    "cookTime": "1 hr",
+    "servings": 8,
+    "photo": "photos/espresso-coquito.webp",
+    "photoPosition": "50% 40%",
+    "ingredients": [
+      "½ cup ground coffee (e.g. Café Bustelo or Pilón), brewed strong with 1 cup water",
+      "1 can (15 oz) cream of coconut",
+      "1 can (13.5 oz) coconut milk",
+      "1 can (14 oz) sweetened condensed milk",
+      "¾ cup evaporated milk",
+      "1–2 tbsp instant espresso powder",
+      "1 tsp vanilla extract",
+      "½ tsp ground cinnamon",
+      "⅛ tsp freshly grated nutmeg",
+      "¾ cup white rum",
+      "½ cup dark rum"
+    ],
+    "steps": [
+      "Brew and cool the coffee. Brew the coffee strong (a moka pot works well) and let it cool completely. Warm coffee can make the coconut fat separate.",
+      "Blend. Blend everything on high for 1 to 2 minutes until smooth.",
+      "Bottle and chill. Funnel into clean bottles, leaving about an inch at the top, seal and chill at least 1 hour.",
+      "Serve. Shake well before pouring. At home, top with whipped cream, a little nutmeg and an espresso bean."
+    ],
+    "notes": "Makes about 8 cups, enough for 8 eight-ounce gift bottles. Keeps 4 to 6 weeks in the fridge; label it 4 weeks to play it safe. It isn't shelf-stable, so it goes straight in the fridge. The coconut fat firms up when cold; let the bottle sit out 10 minutes, then shake hard. The whipped cream garnish is only for serving at home, so the bottles keep. Label bottles with the date made, \"Keep refrigerated\", \"Shake well\", \"Contains alcohol\" and allergens: milk, coconut. Adapted from Goya's Coffee Coquito.",
+    "addedAt": "2026-12-19T13:51:12.492Z"
+  },
+  {
+    "id": 73,
+    "slug": "classic-coquito",
+    "title": "Classic Coquito",
+    "cuisine": "Drinks",
+    "tags": [
+      "coquito",
+      "puerto rican",
+      "rum",
+      "holiday",
+      "make ahead",
+      "gift"
+    ],
+    "prepTime": "10 min",
+    "cookTime": "2 hr",
+    "servings": 8,
+    "photo": "photos/classic-coquito.webp",
+    "photoPosition": "50% 50%",
+    "ingredients": [
+      "1 can (15 oz) coconut milk",
+      "1 can (15 oz) cream of coconut (e.g. Coco López or Goya)",
+      "1 can (12 to 14 oz) evaporated milk",
+      "1 can (14 oz) sweetened condensed milk",
+      "½ tsp ground cinnamon",
+      "¼ tsp freshly grated nutmeg",
+      "¾ cup white rum (e.g. Don Q Cristal or Bacardi Superior)",
+      "½ cup dark rum (e.g. Ron del Barrilito 3 Star)"
+    ],
+    "steps": [
+      "Blend the base. Blend everything except the rum on high for about 1 minute, until smooth with no lumps.",
+      "Add the rum. Add both rums and stir by hand, or pulse briefly if your blender is big enough.",
+      "Bottle it. Funnel into clean bottles, leaving about an inch at the top so it can be shaken, and seal.",
+      "Chill. Chill at least 2 hours. Overnight is better.",
+      "Serve. Shake well before pouring."
+    ],
+    "notes": "Makes about 8 cups, enough for 8 eight-ounce gift bottles. A blend of white and dark rum, a little lighter on rum than the original so it's only slightly boozy. Keeps up to 2 months in the fridge. It isn't shelf-stable, so it goes straight in the fridge. The coconut fat firms up when cold; that's normal. Let the bottle sit out 10 minutes, then shake hard. Label bottles with the date made, \"Keep refrigerated\", \"Shake well\", \"Contains alcohol\" and allergens: milk, coconut. Adapted from Kitchen Gidget.",
+    "addedAt": "2026-12-19T13:51:12.492Z"
+  },
+  {
     "id": 63,
     "slug": "sol-y-sombra",
     "title": "Sol y Sombra (Mazamorra Morada + Arroz con Leche)",
